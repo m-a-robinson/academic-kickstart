@@ -15,7 +15,8 @@ publication: Journal of Biomechanics
 url_pdf: https://doi.org/10.1016/j.jbiomech.2026.113710
 doi: https://doi.org/10.1016/j.jbiomech.2026.113710
 tags:
-- Needs review
-projects: []
-draft: true
+- Research Design
+projects:
+- methods
+draft: false
 ---
