@@ -18,7 +18,10 @@ publication: Scientific Reports
 url_pdf: https://doi.org/10.1038/s41598-026-75675-x
 doi: https://doi.org/10.1038/s41598-026-75675-x
 tags:
-- Needs review
-projects: []
-draft: true
+- Ankle instability
+- Hopping
+- Simulation
+projects:
+- clinical
+draft: false
 ---
